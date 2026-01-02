@@ -2,17 +2,17 @@ package org.parkinglot.entities;
 
 import org.parkinglot.enums.VehicleSize;
 
-abstract class Vehicle {
+public abstract class Vehicle {
     private final String vehicleNumber;
     private final VehicleSize vehicleSize ;
     Vehicle(String vehicleNumber, VehicleSize vehicleSize) {
         this.vehicleNumber = vehicleNumber;
         this.vehicleSize = vehicleSize;
     }
-    String getVehicleNumber() {
+    public String getVehicleNumber() {
         return vehicleNumber;
     }
-    VehicleSize getVehicleSize() {
+    public VehicleSize getVehicleSize() {
         return vehicleSize;
     }
 }
